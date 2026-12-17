@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#07110c">
+<title>Mr.ORG GIFs — Free GIF Downloads</title>
+<style>
+:root{--bg:#07110c;--panel:#0d1b13;--panel2:#102319;--green:#28d17c;--green2:#16a765;--gold:#e8c56a;--text:#eef8f0;--muted:#9bb0a1;--line:#1d3929}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#173b27 0,transparent 38%),var(--bg);color:var(--text);font:15px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1180px,calc(100% - 36px));margin:auto}
+header{position:sticky;top:0;z-index:5;background:#07110ceF;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:900;letter-spacing:.4px;font-size:20px;text-decoration:none}.brand b{color:var(--green)}.navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a{text-decoration:none}.navlinks a:hover{color:var(--green)}
+.hero{padding:68px 0 36px;text-align:center}.eyebrow{display:inline-flex;gap:8px;align-items:center;color:var(--gold);border:1px solid #705c2b;background:#241e10;padding:6px 12px;border-radius:99px;font-size:11px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+h1{font-size:clamp(38px,7vw,68px);line-height:1.04;letter-spacing:-2.5px;margin:20px 0 14px}h1 span{color:var(--green)}.lead{color:var(--muted);max-width:610px;margin:0 auto 28px;font-size:16px}
+.searchbox{display:flex;max-width:700px;margin:auto;padding:7px;background:#0d1b13;border:1px solid #28523a;border-radius:15px;box-shadow:0 16px 60px #0007}.searchbox input{flex:1;min-width:0;background:transparent;border:0;outline:0;color:var(--text);padding:13px 14px;font:inherit}.searchbox button,.btn{border:0;border-radius:10px;background:var(--green);color:#041109;font-weight:850;padding:12px 20px;cursor:pointer}.searchbox button:hover,.btn:hover{background:#52e99a}
+.chips{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin:18px auto 0}.chip{border:1px solid var(--line);background:#0c1911;color:#b8cabe;border-radius:99px;padding:7px 13px;cursor:pointer;font-size:12px}.chip:hover{border-color:var(--green);color:var(--green)}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:15px;margin:42px 0 18px}.sectionhead h2{font-size:23px;margin:0;letter-spacing:-.5px}.sectionhead p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.status{font-size:12px;color:var(--muted);min-height:22px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.gifcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s;min-width:0}.gifcard:hover{transform:translateY(-3px);border-color:#327c50;box-shadow:0 14px 35px #0005}.gifimage{position:relative;aspect-ratio:1.2;background:#102319;display:grid;place-items:center;overflow:hidden}.gifimage img{width:100%;height:100%;object-fit:cover;display:block}.watermark{position:absolute;top:9px;left:9px;padding:5px 8px;border-radius:5px;background:#07110cdb;color:var(--gold);font-size:9px;font-weight:900;letter-spacing:.5px;text-shadow:0 1px 2px #000;pointer-events:none}.gifmeta{padding:12px}.giftitle{font-size:13px;font-weight:750;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;margin-bottom:10px}.actions{display:flex;gap:8px}.actions a,.actions button{flex:1;text-align:center;text-decoration:none;border:1px solid #2a5038;background:#13251a;color:#cfe6d5;padding:8px 5px;border-radius:8px;font-size:11px;font-weight:800;cursor:pointer}.actions a.download{background:#123d27;border-color:#1e7947;color:#71f0a8}.actions a:hover,.actions button:hover{border-color:var(--green)}
+.empty{grid-column:1/-1;padding:40px 20px;text-align:center;border:1px dashed #31543e;border-radius:14px;color:var(--muted)}.empty strong{display:block;color:var(--text);font-size:18px;margin-bottom:6px}
+.info{margin:44px 0;background:linear-gradient(120deg,#10271a,#0b1710);border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:1.2fr 1fr;gap:24px}.info h3{margin:0 0 8px}.info p{color:var(--muted);font-size:13px;margin:0}.info code{color:var(--gold)}.info a{color:var(--green)}
+.contact{margin:48px 0 70px;display:grid;grid-template-columns:1fr 1fr;gap:28px}.contact h2{font-size:26px;margin:0 0 8px}.contact p{color:var(--muted);font-size:14px}.form{display:grid;gap:10px}.form input,.form textarea{width:100%;padding:12px 13px;background:#0d1b13;border:1px solid var(--line);border-radius:9px;color:var(--text);font:inherit;outline:none}.form input:focus,.form textarea:focus{border-color:var(--green)}.form textarea{min-height:110px;resize:vertical}.form small{color:var(--muted);font-size:11px}
+footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:640px){.wrap{width:min(100% - 24px,1180px)}.nav{height:62px}.navlinks{gap:13px;font-size:12px}.hero{padding:48px 0 25px}h1{letter-spacing:-1.5px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gifmeta{padding:9px}.actions{gap:5px}.actions a,.actions button{font-size:10px;padding:8px 3px}.info,.contact{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#"><b>Mr.</b>ORG GIFs</a><nav class="navlinks"><a href="#gallery">Explore</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow"><i class="dot"></i> Free GIF library</div>
+<h1>Find it. <span>GIF it.</span><br>Share the moment.</h1>
+<p class="lead">Discover animated GIFs for reactions, fun, celebrations and everyday moments. Search, preview and download GIFs for free.</p>
+<form class="searchbox" id="searchForm"><input id="query" type="search" placeholder="Search GIFs… try happy, cat, celebration" aria-label="Search GIFs"><button type="submit">Search GIFs</button></form>
+<div class="chips"><button class="chip" data-query="trending">Trending</button><button class="chip" data-query="funny">Funny</button><button class="chip" data-query="love">Love</button><button class="chip" data-query="reaction">Reactions</button><button class="chip" data-query="animals">Animals</button><button class="chip" data-query="celebration">Celebration</button></div>
+</section>
+<section id="gallery">
+<div class="sectionhead"><div><h2 id="galleryTitle">Popular GIFs</h2><p>Fresh picks from the GIF search library</p></div><div class="status" id="status" aria-live="polite">Loading GIFs…</div></div>
+<div class="grid" id="grid"><div class="empty"><strong>Connecting to GIF library…</strong>Please wait a moment.</div></div>
+</section>
+<section class="info" id="about">
+<div><h3>Welcome to Mr.ORG GIFs</h3><p>A simple place to discover GIFs. The gold “FREE GIF BY Mr.ORG” label is a website badge only. Downloads are the original GIF files, without an added watermark.</p></div>
+<div><h3>About GIF availability</h3><p>This site searches a third-party GIF catalogue, so it cannot promise every GIF ever made. Each GIF remains subject to its creator's rights and the provider's terms. Please download and reuse content only where you have permission.</p></div>
+</section>
+<section class="contact" id="contact">
+<div><h2>Get in touch</h2><p>Have a question, suggestion or a GIF collection you'd like to see? Send a message.</p><p><b style="color:var(--gold)">Mr.ORG</b> · Here to keep the internet animated.</p></div>
+<form class="form" id="contactForm"><input id="sender" required placeholder="Your name" aria-label="Your name"><input id="email" required type="email" placeholder="Your email" aria-label="Your email"><textarea id="message" required placeholder="Your message" aria-label="Your message"></textarea><button class="btn" type="submit">Send message</button><small>This free static site opens your email app to send the message. Set your email address in the code before publishing.</small></form>
+</section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Mr.ORG GIFs. Made for GIF lovers.</span><span>Free to browse · Original downloads · Green & gold edition</span></div></footer>
+<script>
+/*
+  GIF SEARCH SETUP:
+  1. Create a free developer app at https://developers.giphy.com/
+  2. Copy your GIPHY API key and paste it below.
+  3. GIPHY's free developer tier has usage limits and provider terms.
+*/
+const GIPHY_API_KEY = "PASTE_YOUR_FREE_GIPHY_API_KEY_HERE";
+const CONTACT_EMAIL = "YOUR_EMAIL@example.com";
+const grid = document.getElementById("grid");
+const statusEl = document.getElementById("status");
+const queryInput = document.getElementById("query");
+document.getElementById("year").textContent = new Date().getFullYear();
+
+function safeText(value){return String(value||"GIF").replace(/[<>]/g,"").slice(0,90)}
+function card(item){
+  const images=item.images||{};
+  const preview=(images.fixed_width&&images.fixed_width.url)||(images.preview_gif&&images.preview_gif.url)||(images.original&&images.original.url);
+  const original=(images.original&&images.original.url)||preview;
+  if(!preview||!original)return "";
+  const title=safeText(item.title||"Free GIF");
+  const el=document.createElement("article");el.className="gifcard";
+  const visual=document.createElement("div");visual.className="gifimage";
+  const img=document.createElement("img");img.src=preview;img.alt=title;img.loading="lazy";visual.appendChild(img);
+  const badge=document.createElement("span");badge.className="watermark";badge.textContent="FREE GIF BY Mr.ORG";visual.appendChild(badge);
+  const meta=document.createElement("div");meta.className="gifmeta";
+  const name=document.createElement("div");name.className="giftitle";name.textContent=title;
+  const actions=document.createElement("div");actions.className="actions";
+  const view=document.createElement("a");view.href=original;view.target="_blank";view.rel="noopener";view.textContent="Preview";
+  const down=document.createElement("a");down.href=original;down.target="_blank";down.rel="noopener";down.className="download";down.textContent="Download ↗";down.title="Open the original GIF; use Save image as to download";
+  actions.append(view,down);meta.append(name,actions);el.append(visual,meta);return el;
+}
+async function searchGIFs(term){
+  document.getElementById("galleryTitle").textContent=term==="trending"?"Trending GIFs":`GIFs for “${term}”`;
+  statusEl.textContent="Searching…";grid.innerHTML="";
+  if(!GIPHY_API_KEY||GIPHY_API_KEY.includes("PASTE_YOUR")){
+    grid.innerHTML='<div class="empty"><strong>One quick setup step</strong>Add your free GIPHY API key in this file to activate live GIF search. See the setup instructions below the page code.</div>';
+    statusEl.textContent="API key needed";return;
+  }
+  try{
+    const endpoint=term==="trending"?"trending":"search";
+    const url=new URL(`https://api.giphy.com/v1/gifs/${endpoint}`);
+    url.searchParams.set("api_key",GIPHY_API_KEY);url.searchParams.set("limit","24");url.searchParams.set("rating","g");
+    if(endpoint==="search")url.searchParams.set("q",term);
+    const response=await fetch(url);if(!response.ok)throw new Error("GIF provider returned "+response.status);
+    const data=await response.json();const items=data.data||[];
+    items.forEach(item=>{const el=card(item);if(el)grid.appendChild(el)});
+    if(!items.length)grid.innerHTML='<div class="empty"><strong>No GIFs found</strong>Try another search term.</div>';
+    statusEl.textContent=`${items.length} GIFs found`;
+  }catch(error){grid.innerHTML='<div class="empty"><strong>Could not load GIFs</strong>Check your internet connection and API key, then try again.</div>';statusEl.textContent="Search unavailable";console.error(error)}
+}
+document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDefault();const q=queryInput.value.trim();if(q)searchGIFs(q)});
+document.querySelectorAll("[data-query]").forEach(btn=>btn.addEventListener("click",()=>{queryInput.value=btn.dataset.query;searchGIFs(btn.dataset.query)}));
+document.getElementById("contactForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!CONTACT_EMAIL||CONTACT_EMAIL.includes("YOUR_EMAIL")){alert("Site owner: add your email address to CONTACT_EMAIL in the code before publishing.");return}
+  const subject=encodeURIComponent("Message from Mr.ORG GIFs website");
+  const body=encodeURIComponent(`Name: ${document.getElementById("sender").value}\nEmail: ${document.getElementById("email").value}\n\n${document.getElementById("message").value}`);
+  window.location.href=`mailto:${CONTACT_EMAIL}?subject=${subject}&body=${body}`;
+});
+searchGIFs("trending");
+</script>
+</body>
+</html>
